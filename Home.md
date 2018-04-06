@@ -75,7 +75,7 @@ where:
 ![loss function](https://i.imgur.com/AOgwlkH.png)
 
 where:
-     h - number of unobserved checkpoints,
+     h - number of unobserved checkpoints,  
      n - number of cameras.
 
 ### Cooling
