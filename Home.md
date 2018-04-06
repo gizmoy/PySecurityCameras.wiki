@@ -48,7 +48,7 @@ Process of optimization can be configured through the _./config.json_ file which
 
 where:
 * "boxes" - list of rooms' representations.
-** eweferf
+* eweferf
 
 ### Input
 
