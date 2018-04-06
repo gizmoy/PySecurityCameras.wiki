@@ -43,7 +43,12 @@ Process of optimization can be configured through the _./config.json_ file which
   "h_exp": 1.0,
   "n_exp": 1.0,
   "verbose": true
+}
 </pre>
+
+where:
+* "boxes" - list of rooms' representations.
+** eweferf
 
 ### Input
 
