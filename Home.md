@@ -70,18 +70,32 @@ where:
 * **"n_exp"** - linear factor which scales loss component related to cameras number (see "Loss function" section).
 * **"verbose"** - when true provides additional details about initialization and optimization.
 
+### Loss function
 
-
-
+### Cooling
 
 ### Input
 
-### Running
+* _./config.json_
 
-### Output 
+### Run
+
+<pre>
+cd PySecurityCameras
+python main.py
+</pre>
+
+### Output
+
+After optimization following files are generated:
+1. _./init.png_ - image with initial camera's arrengment.
+2. _./out.png_ - image with final cameras' arrengment.
+3. _./cost.png_ - image with value of cost function during optimization.
 
 ### Examples of results
 
 On the left are final arrengments of cameras and on the right are values of loss functions during optimization.
 
 ![results](https://i.imgur.com/NBmmBjR.png)
+
+### Hyperparameters tuning 
