@@ -11,3 +11,7 @@ PySecurityCameras is an application which finds optimal arrangement of cameras l
 ### 
 
 ### Results
+
+On the left are final arrengments of cameras and on the right are values of loss functions during optimization.
+
+![results](https://i.imgur.com/NBmmBjR.png)
