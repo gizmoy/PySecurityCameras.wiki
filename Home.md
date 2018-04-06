@@ -72,7 +72,15 @@ where:
 
 ### Loss function
 
+![loss function](https://i.imgur.com/AOgwlkH.png)
+
+where:
+     h - number of unobserved checkpoints,
+     n - number of cameras.
+
 ### Cooling
+
+To do...
 
 ### Input
 
@@ -99,3 +107,5 @@ On the left are final arrengments of cameras and on the right are values of loss
 ![results](https://i.imgur.com/NBmmBjR.png)
 
 ### Hyperparameters tuning 
+
+To do...
