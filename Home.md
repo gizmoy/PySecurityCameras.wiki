@@ -48,7 +48,31 @@ Process of optimization can be configured through the _./config.json_ file which
 
 where:
 * **"boxes"** - list of rooms' representations.
-* eweferf
+    * **"vertex"** - box's bottom left vertex.
+        * **"x"** - vertex's x coordinate.
+        * **"y"** - vertex's y coordinate.
+    * **"width"** - box's width.
+    * **"height"** - box's height.
+
+* **"cooling"** - configuration of cooling.
+    * **"type"** - cooling's type (three possibilites: "log", "lin" & "exp").
+    * **"base"** - initial baseline.
+    * **"tau"** - tau (see "Cooling" section).
+
+* **"camera_range"** - 0.15,
+* **"max_cameras"** - 10,
+* **"max_iterations"** - 20000,
+* **"distance"** - 0.02,
+* **"sigma"** - 0.1,
+* **"alpha"** - 1.0,
+* **"beta"** - 150.0,
+* **"h_exp"** - 1.0,
+* **"n_exp"** - 1.0,
+* **"verbose"** - true
+
+
+
+
 
 ### Input
 
