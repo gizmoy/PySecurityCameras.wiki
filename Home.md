@@ -4,13 +4,54 @@
 
 PySecurityCameras is an application which finds optimal arrangement of cameras located in collection od rooms. Cameras and rooms are difined as shapes on 2D plane - camera being a circle and room being a rectangle. Search of the best coordinates is performed using Simulated Annealing algorithm.
 
-### Problem
+### Configuration
 
-### Simulated Annealing
+Process of optimization can be configured through the _./config.json_ file which has following structure:
 
-### 
+<pre>
+{
+  "boxes": [
+    {
+      "vertex": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "width": 0.3,
+      "height": 1.0
+    },
+    {
+      "vertex": {
+        "x": 0.3,
+        "y": 0.3
+      },
+      "width": 0.7,
+      "height": 0.6
+    }
+  ],
+  "cooling": {
+    "type": "lin",
+    "base": 0.001,
+    "tau": 20.0
+  },
+  "camera_range": 0.15,
+  "max_cameras": 10,
+  "max_iterations": 20000,
+  "distance": 0.02,
+  "sigma": 0.1,
+  "alpha": 1.0,
+  "beta": 150.0,
+  "h_exp": 1.0,
+  "n_exp": 1.0,
+  "verbose": true
+</pre>
 
-### Results
+### Input
+
+### Running
+
+### Output 
+
+### Examples of results
 
 On the left are final arrengments of cameras and on the right are values of loss functions during optimization.
 
