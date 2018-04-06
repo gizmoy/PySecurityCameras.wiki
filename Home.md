@@ -55,20 +55,20 @@ where:
     * **"height"** - box's height.
 
 * **"cooling"** - configuration of cooling.
-    * **"type"** - cooling's type (three possibilites: "log", "lin" & "exp").
-    * **"base"** - initial baseline.
+    * **"type"** - cooling type (three possibilites: "log", "lin" & "exp").
+    * **"base"** - initial baseline (see "Cooling" section).
     * **"tau"** - tau (see "Cooling" section).
 
-* **"camera_range"** - 0.15,
-* **"max_cameras"** - 10,
-* **"max_iterations"** - 20000,
-* **"distance"** - 0.02,
-* **"sigma"** - 0.1,
-* **"alpha"** - 1.0,
-* **"beta"** - 150.0,
-* **"h_exp"** - 1.0,
-* **"n_exp"** - 1.0,
-* **"verbose"** - true
+* **"camera_range"** - camera's range of vision.
+* **"max_cameras"** - maximum number of cameras.
+* **"max_iterations"** - maximum number of iterations.
+* **"distance"** - distance between checkpoints.
+* **"sigma"** - standard deviation of new coordiantes (exploration).
+* **"alpha"** - linear factor which scales loss component related to unobserved checkpoints (see "Loss function" section).
+* **"beta"** - linear factor which scales loss component related to cameras number (see "Loss function" section).
+* **"h_exp"** - exponent which scales loss component related to unobserved checkpoints (see "Loss function" section),
+* **"n_exp"** - linear factor which scales loss component related to cameras number (see "Loss function" section).
+* **"verbose"** - when true provides additional details about initialization and optimization.
 
 
 
