@@ -80,7 +80,20 @@ where:
 
 ### Cooling
 
-To do...
+Type of cooling is configured through property "type" of object "cooling" in _./config.json_ file. There are three types of cooling (where i is a number of iteration):
+
+1. Logarithmic - set "type" to "log"
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.codecogs.com/eqnedit.php?latex=T_i&space;=&space;\frac{\tau}{1&plus;log(1&plus;i)}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?T_i&space;=&space;\frac{\tau}{1&plus;log(1&plus;i)}" title="T_i = \frac{\tau}{1+log(1+i)}" /></a>
+
+2. Linear - set "type" to "lin",
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.codecogs.com/eqnedit.php?latex=T_i&space;=&space;\tau&space;-&space;bi" target="_blank"><img src="https://latex.codecogs.com/gif.latex?T_i&space;=&space;\tau&space;-&space;bi" title="T_i = \tau - bi" /></a>
+
+
+3. Exponential - set "type" to "exp"
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.codecogs.com/eqnedit.php?latex=T_i&space;=&space;\tau&space;-&space;b^i" target="_blank"><img src="https://latex.codecogs.com/gif.latex?T_i&space;=&space;\tau&space;-&space;b^i" title="T_i = \tau - b^i" /></a>
 
 ### Input
 
