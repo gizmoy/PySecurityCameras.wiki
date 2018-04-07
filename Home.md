@@ -1,10 +1,12 @@
 # PySecurityCameras
 
-### Introduction
+## Introduction
 
 PySecurityCameras is an application which finds optimal arrangement of cameras located in collection od rooms. Cameras and rooms are difined as shapes on 2D plane - camera being a circle and room being a rectangle. Search of the best coordinates is performed using Simulated Annealing algorithm.
 
-### Configuration
+## Configuration
+
+### Configuration file
 
 Process of optimization can be configured through the _./config.json_ file which has following structure:
 
@@ -95,6 +97,8 @@ Type of cooling is configured through property "type" of object "cooling" in _./
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.codecogs.com/eqnedit.php?latex=T_i&space;=&space;\tau&space;-&space;b^i" target="_blank"><img src="https://latex.codecogs.com/gif.latex?T_i&space;=&space;\tau&space;-&space;b^i" title="T_i = \tau - b^i" /></a>
 
+## Execution
+
 ### Input
 
 * _./config.json_
@@ -119,7 +123,9 @@ On the left are final arrengments of cameras and on the right are values of loss
 
 ![results](https://i.imgur.com/NBmmBjR.png)
 
-### Hyperparameters tuning 
+## Hyperparameters fine-tuning 
+
+### Configuration
 
 Hyperparameters can be found using experiments which can be performed by running the _./experiments/main.py_ file. In configuaraion file _./experiments/experiment_config.json_ user can select examined parameter as well as intervals from which values are sampled. Experiment configuration file has a following structure:
 
@@ -149,12 +155,36 @@ where:
     * **"beg"** - beginnig of the interval.
     * **"end"** - end of the interval.
 
-* **"num_values"** -  object from _./config.json_ file.
+* **"num_values"** -  number of samples.
 
-* **"num_tries"** -  object from _./config.json_ file.
+* **"num_tries"** -  number of tries on one sample.
 
-* **"param"** -  object from _./config.json_ file.
+* **"param"** - name of parameter which is a independent variable.
 
-* **"tested"** -  object from _./config.json_ file.
+* **"tested"** -  name of parameter which is a dependent variable with 5 possible values:
+    * **"cost"** - value of cost function.
+    * **"num_cameras"** - value of cameras' number.
+    * **"unobserved_fraction"** - fraction of unobserved checkpoints to observed ones.
+    * **"exec_time"** - execution time.
+
+## Execution
+
+### Input
+
+* _./experiments/experiment_config.json_
+
+### Run
+
+<pre>
+cd PySecurityCameras/experiments
+python main.py
+</pre>
+
+
+### Output
+
+In a result a _./experiments/<param>_test_on_<tested>.png_ is generated.
+
+### Examples of experiments results
 
 ![example of experiment](https://i.imgur.com/kC7MJ3T.png)
