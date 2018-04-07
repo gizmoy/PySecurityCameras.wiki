@@ -183,7 +183,7 @@ python main.py
 
 ### Output
 
-In a result a <pre>./experiments/{param}_test_on_{tested}.png</pre> is generated.
+In a result a _./experiments/{param}/_test/_on/_{tested}.png_ is generated.
 
 ### Examples of experiments results
 
