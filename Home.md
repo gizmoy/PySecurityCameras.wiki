@@ -121,4 +121,6 @@ On the left are final arrengments of cameras and on the right are values of loss
 
 ### Hyperparameters tuning 
 
+Hyperparameters can be found during using experiments. To perform an experiment run _./experiment/main.py_ file.
+
 ![example of experiment](https://i.imgur.com/kC7MJ3T.png)
