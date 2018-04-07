@@ -121,4 +121,4 @@ On the left are final arrengments of cameras and on the right are values of loss
 
 ### Hyperparameters tuning 
 
-![example of experiment](https://i.imgur.com/GbDD9lu.png)
+![example of experiment](https://i.imgur.com/kC7MJ3T.png)
