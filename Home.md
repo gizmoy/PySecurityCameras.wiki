@@ -121,6 +121,40 @@ On the left are final arrengments of cameras and on the right are values of loss
 
 ### Hyperparameters tuning 
 
-Hyperparameters can be found during using experiments. To perform an experiment run _./experiment/main.py_ file.
+Hyperparameters can be found using experiments which can be performed by running the _./experiments/main.py_ file. In configuaraion file _./experiments/experiment_config.json_ user can select examined parameter as well as intervals from which values are sampled. Experiment configuration file has a following structure:
+
+<pre>
+{
+  "problem": {
+    /*
+      object from _./config.json_ file
+    */
+  },
+  "interval": {
+    "beg": 0.5,
+    "end": 1
+  },
+  "num_values": 10,
+  "num_tries": 10,
+  "param": "beta",
+  "tested": "cost"
+}
+</pre>
+
+where:
+
+* **"problem"** -  object from _./config.json_ file.
+
+* **"interval"** - numerical interval from which values of examined parameter are sampled.
+    * **"beg"** - beginnig of the interval.
+    * **"end"** - end of the interval.
+
+* **"num_values"** -  object from _./config.json_ file.
+
+* **"num_tries"** -  object from _./config.json_ file.
+
+* **"param"** -  object from _./config.json_ file.
+
+* **"tested"** -  object from _./config.json_ file.
 
 ![example of experiment](https://i.imgur.com/kC7MJ3T.png)
